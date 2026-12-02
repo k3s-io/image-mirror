@@ -13,6 +13,9 @@ sync:
 - source: coredns/coredns:1.14.7
   target: ghcr.io/k3s-io/mirrored-coredns-coredns:1.14.7
   type: image
+- source: coredns/coredns:1.15.0
+  target: ghcr.io/k3s-io/mirrored-coredns-coredns:1.15.0
+  type: image
 - source: docker.io/rancher/local-path-provisioner:v0.0.37
   target: ghcr.io/k3s-io/local-path-provisioner:v0.0.37
   type: image
@@ -34,8 +37,14 @@ sync:
 - source: library/traefik:3.7.15
   target: ghcr.io/k3s-io/mirrored-library-traefik:3.7.15
   type: image
+- source: library/traefik:3.7.19
+  target: ghcr.io/k3s-io/mirrored-library-traefik:3.7.19
+  type: image
 - source: registry.k8s.io/metrics-server/metrics-server:v0.9.0
   target: ghcr.io/k3s-io/mirrored-metrics-server:v0.9.0
+  type: image
+- source: registry.k8s.io/metrics-server/metrics-server:v0.9.1
+  target: ghcr.io/k3s-io/mirrored-metrics-server:v0.9.1
   type: image
 - source: registry.k8s.io/pause:3.10
   target: ghcr.io/k3s-io/mirrored-pause:3.10
