@@ -3,6 +3,7 @@ Artifacts:
   Tags:
   - 1.14.6
   - 1.14.7
+  - 1.15.0
 - SourceArtifact: docker.io/rancher/local-path-provisioner
   Tags:
   - v0.0.37
@@ -31,6 +32,7 @@ Artifacts:
   - 3.7.12
   - 3.7.13
   - 3.7.15
+  - 3.7.19
 - DoNotMirror: true
   SourceArtifact: longhornio/backing-image-manager
   Tags:
@@ -86,6 +88,7 @@ Artifacts:
 - SourceArtifact: registry.k8s.io/metrics-server/metrics-server
   Tags:
   - v0.9.0
+  - v0.9.1
   TargetArtifactName: mirrored-metrics-server
 - SourceArtifact: registry.k8s.io/pause
   Tags:
